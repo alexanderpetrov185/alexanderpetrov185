@@ -1,13 +1,3 @@
-# Александр Петров
-
-Разработчик веб- и мобильных приложений. Работаю с JavaScript, TypeScript, Kotlin и Node.js. Создаю функциональные и надёжные программные решения.
-
-## Направления разработки
-
-- Веб-разработка: React, Next.js, TypeScript, Node.js, NestJS
-- Мобильная разработка: Android, Kotlin, Jetpack Compose
-- Инфраструктура: Docker, Docker Compose, PostgreSQL, Redis
-
 ## Проекты
 
 ### WireDeck
